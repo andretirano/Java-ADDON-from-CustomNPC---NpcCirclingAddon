@@ -1,0 +1,16 @@
+{
+  "npccircling.button": "Circling AI (take turns)",
+  "npccircling.title": "Circling AI",
+  "npccircling.enabled.on": "Circling: ON",
+  "npccircling.enabled.off": "Circling: OFF",
+  "npccircling.slots": "Attack slots",
+  "npccircling.min_radius": "Min circle radius",
+  "npccircling.max_radius": "Max circle radius",
+  "npccircling.aggression": "Aggression: %s",
+  "npccircling.aggression.0": "Calm",
+  "npccircling.aggression.1": "Normal",
+  "npccircling.aggression.2": "Aggressive",
+  "npccircling.save": "Save",
+  "npccircling.cancel": "Cancel",
+  "npccircling.loading": "Loading from server..."
+}

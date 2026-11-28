@@ -1,0 +1,16 @@
+{
+  "npccircling.button": "IA de circulação (revezar)",
+  "npccircling.title": "IA de circulação",
+  "npccircling.enabled.on": "Circulação: LIGADA",
+  "npccircling.enabled.off": "Circulação: DESLIGADA",
+  "npccircling.slots": "Vagas de ataque",
+  "npccircling.min_radius": "Raio mínimo da órbita",
+  "npccircling.max_radius": "Raio máximo da órbita",
+  "npccircling.aggression": "Agressividade: %s",
+  "npccircling.aggression.0": "Calma",
+  "npccircling.aggression.1": "Normal",
+  "npccircling.aggression.2": "Agressiva",
+  "npccircling.save": "Salvar",
+  "npccircling.cancel": "Cancelar",
+  "npccircling.loading": "Carregando do servidor..."
+}
